@@ -1,3 +1,5 @@
+Build this simple calculator app using Github Copilot.
+
 # HTML + JavaScript Project
 
 This project is a simple HTML and JavaScript starter using npm for tooling.
